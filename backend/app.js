@@ -20,20 +20,20 @@ app.use(cors({
     credentials: true,
 }));
 
-
 app.use(cookieParser());
 
 app.use(express.json());
 
-app.use("/api/packages", packagesRoutes);
-app.use("/api/vehicles", vehiclesRoutes);
-app.use("/api/drivers", driversRoutes);
-app.use("/api/routes", routesRoutes);
-app.use("/api/shipments", shipmentsRoutes);
-app.use("/api/customers", customerRoutes);
+app.use("/api/Packages", packagesRoutes);
+app.use("/api/Vehicles", vehiclesRoutes);
+app.use("/api/Drivers", driversRoutes);
+app.use("/api/Routes", routesRoutes);
+app.use("/api/Shipments", shipmentsRoutes);
+app.use("/api/Customers", customerRoutes);
 app.use("/api/registerCustomer", registerCustomerRoutes);
 app.use("/api/registerDriver", registerDriverRoutes);
 app.use("/api/login", loginCustomerRoutes);
 app.use("/api/loginDriver", loginDriverRoutes);
 app.use("/api/logout", logoutRoutes);
+
 export default app;

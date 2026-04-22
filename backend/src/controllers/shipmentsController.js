@@ -1,4 +1,4 @@
-import shipmentsModel from "../models/shipments.js";
+import shipmentsModel from "../models/Shipments.js";
 
 const shipmentsController = {};
 

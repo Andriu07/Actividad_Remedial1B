@@ -1,4 +1,4 @@
-import routesModel from "../models/routes.js";
+import routesModel from "../models/Routes.js";
 
 const routesController = {};
 

@@ -1,4 +1,4 @@
-import vehiclesModel from "../models/vehicles.js";
+import vehiclesModel from "../models/Vehicles.js";
 
 const vehiclesController = {};
 

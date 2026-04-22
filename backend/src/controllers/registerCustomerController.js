@@ -50,7 +50,7 @@ registerCustomerController.register = async (req, res) => {
     const mailOptions = {
       from: config.email.user_email,
       to: email,
-      subject: "Verificación de cuenta",
+      subject: "Verificación de cuenta (Cliente)",
       text:
         "Para verificar tu cuenta, utiliza este código:   " + randomNumber +  "   expira en 10 minutos",
     };
